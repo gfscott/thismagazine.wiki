@@ -31,7 +31,7 @@ Remember to hit the blue __Save__ button, otherwise the changes will not be save
 
 If, after editing the donation appeal text, it stops working or is displaying strangely, you can always revert to the original code. You can just copy-and-paste it from here:
 
-```
+```html
 <p class="Widget-donate-text">Independent journalism like this needs your support. Make your tax-deductible donation today!</p>
 
 <a class="Widget-donate-link" href="/donate/">Donate Now</a>
